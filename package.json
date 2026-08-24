@@ -1,0 +1,17 @@
+{
+  "name": "cyberops-ai",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @cyberops/web",
+    "build": "npm run build --workspace @cyberops/web",
+    "lint": "npm run lint --workspace @cyberops/web",
+    "test": "npm run test --workspace @cyberops/web"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

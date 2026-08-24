@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Builds
+.next/
+out/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Databases / data
+*.sqlite3
+*.db
+data/postgres/
+data/redis/
+uploads/
+
+# Docker
+docker-compose.override.yml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+.uv-cache/
